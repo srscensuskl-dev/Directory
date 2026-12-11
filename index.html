@@ -1,18 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Census Directory Keralam</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Census Directory keralam</title>
     <style>
-      /* Remove default browser margins and hide outer scrollbars */
-      html, body {
+      * {
+        box-sizing: border-box;
         margin: 0;
         padding: 0;
-        width: 100%;
-        height: 100%;
-        overflow: hidden; 
       }
-      
-      /* Force iframe to perfectly fit the screen without bottom gaps */
+
+      body {
+        background-color: #121212; /* Dark background behind the mobile frame on desktop */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow: hidden;
+      }
+
+      .mobile-container {
+        width: 100%;
+        max-width: 430px; /* Standard mobile width boundary (e.g., iPhone Pro Max) */
+        height: 100vh;
+        max-height: 932px; /* Standard mobile height boundary */
+        aspect-ratio: 9 / 16;
+        background-color: #ffffff;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        overflow: hidden;
+      }
+
       iframe {
         width: 100%;
         height: 100%;
@@ -22,6 +40,8 @@
     </style>
   </head>
   <body>
-    <iframe src="https://script.google.com/macros/s/AKfycbzkzGrx3KMGHJ0F-1p6IpQixbmtk4w80UsBmt4yiZheovxDJCKfILDQQeml6AKw4fxVtg/exec"></iframe>
+    <div class="mobile-container">
+      <iframe src="https://script.google.com/macros/s/AKfycbzAPsSIf0owOAYHjlny04ZxK6Iw1r52hYoe7a3zyN10-OCpo5exsN9Ymb240CpvB6hl/exec"></iframe>
+    </div>
   </body>
 </html>
